@@ -35,7 +35,6 @@ Here are some ideas to get you started:
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=verreauxblack)](https://github.com/anuraghazra/github-readme-stats) -->
 
 
-
 <div align="center">
 
 # Hi, I'm Raj 👋
@@ -76,18 +75,11 @@ and automation developers actually enjoy using.
 | --- | --- |
 | **AI / Agents** | Voice agents, MCP, LLM APIs, tool calling, agent workflows |
 | **Telephony** | Twilio, Plivo, SIP |
+| **Platform** | Low-code / no-code, workflow automation |
 | **Backend** | Node.js, TypeScript, Python, REST, GraphQL |
-| **Data** | PostgreSQL, MongoDB, Redis |
-| **Infra** | Docker, AWS, CI/CD, Linux |
+| **Data** | MySQL, PostgreSQL, MongoDB, Redis |
+| **Infra** | Docker, AWS, CI/CD, Linux, self-hosting |
 
-## 💼 What I build at work
-
-What I work on day to day at [@dronahq](https://github.com/dronahq):
-
-- 🎙️ **Voice agents** that handle live phone calls, connected through Twilio, Plivo and SIP
-- 🔌 **MCP tools** that give agents safe, structured access to real systems
-- 🇮🇳 **In-region architecture** for Indian data residency requirements
-- ⚙️ **Automations** that I build and keep running in production
 <!--
 ## 📊 GitHub Stats
 
@@ -101,14 +93,8 @@ What I work on day to day at [@dronahq](https://github.com/dronahq):
 
 ## 🤝 Let's Connect
 
-I'm open to **collaborations on MCP / AI-agent tooling**, interesting backend problems, and good conversations about automation.
+I'm open to **collaborations on voice agents and MCP / AI-agent tooling**, interesting backend problems, and good conversations about automation.
 The fastest way to reach me is [email](mailto:verreauxblack@outlook.com) or [LinkedIn](https://linkedin.com/in/verreauxblack).
-
-<div align="center">
-
-⭐ *If something here helped you, a star on the repo means a lot.*
-
-</div>
 
 
 
