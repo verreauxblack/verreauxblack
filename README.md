@@ -23,7 +23,17 @@ Here are some ideas to get you started:
 
 <!--
 <a href="https://daily.dev/verreauxblack"><img src="https://api.daily.dev/devcards/v2/REzqTeN3J.png?type=default&r=xgq" width="356" alt="RAJ's Dev Card"/></a>
-![vistors](https://visitor-badge.laobi.icu/badge?page_id=verreauxblack.verreauxblack) -->
+![vistors](https://visitor-badge.laobi.icu/badge?page_id=verreauxblack.verreauxblack)
+
+
+![RAJ's github stats](https://github-readme-stats.vercel.app/api?username=verreauxblack&show_icons=true&theme=radical)    
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=verreauxblack&theme=radical)
+-->
+
+<!--(https://github.com/anuraghazra/github-readme-stats) [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=verreauxblack&repo=CSS_Art)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=verreauxblack)](https://github.com/anuraghazra/github-readme-stats) -->
+
 
 
 <div align="center">
@@ -101,10 +111,3 @@ The fastest way to reach me is [email](mailto:verreauxblack@outlook.com) or [Lin
 
 
 
-![RAJ's github stats](https://github-readme-stats.vercel.app/api?username=verreauxblack&show_icons=true&theme=radical)    
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=verreauxblack&theme=radical)
--->
-
-<!--(https://github.com/anuraghazra/github-readme-stats) [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=verreauxblack&repo=CSS_Art)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=verreauxblack)](https://github.com/anuraghazra/github-readme-stats) -->
