@@ -69,7 +69,7 @@ and automation developers actually enjoy using.
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,python,rust,react,express,postgres,mongodb,redis,docker,git,aws,linux&perline=7" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,python,rust,react,express,mysql,postgres,mongodb,redis,docker,git,aws,linux,mcp&perline=7" alt="tech stack" />
 </p>
 
 | Area | Tools |
