@@ -88,7 +88,7 @@ What I work on day to day at [@dronahq](https://github.com/dronahq):
 - 🔌 **MCP tools** that give agents safe, structured access to real systems
 - 🇮🇳 **In-region architecture** for Indian data residency requirements
 - ⚙️ **Automations** that I build and keep running in production
-
+<!--
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -97,6 +97,7 @@ What I work on day to day at [@dronahq](https://github.com/dronahq):
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=verreauxblack&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 </div>
+-->
 
 ## 🤝 Let's Connect
 
