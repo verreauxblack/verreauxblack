@@ -41,7 +41,7 @@ Here are some ideas to get you started:
 
 ### Senior Software Engineer · Voice AI Agents · MCP Tools · Backend & Automation
 
-I build the plumbing that lets AI agents and low-code platforms do real work:
+With 5+ years in backend and automation, I build the plumbing that lets AI agents and low-code platforms do real work:
 voice agents on real phone lines (Twilio, Plivo, SIP), MCP servers, reliable backends,
 and automation developers actually enjoy using.
 
