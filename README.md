@@ -46,7 +46,7 @@ voice agents on real phone lines (Twilio, Plivo, SIP), MCP servers, reliable bac
 and automation developers actually enjoy using.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-verreauxblack-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/verreauxblack)
-[![Substack](https://img.shields.io/badge/Substack-Read-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@verreauxblack)
+<!--[![Substack](https://img.shields.io/badge/Substack-Read-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@verreauxblack)-->
 [![Hashnode](https://img.shields.io/badge/Hashnode-Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://verreauxblack.hashnode.dev)
 [![X](https://img.shields.io/badge/X-@verreauxblack-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/verreauxblack)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:verreauxblack@outlook.com)
